@@ -10,7 +10,19 @@ be rough; clean them up during the weekly research run.
 
 ## 2026-11-09
 
-- TODO Research question or topic.
+- TODO revisit my sigma govneranace thin layer epic - it feels like it's dragging on. what else do we need to do to call this complete?
+  Related paths:
+  Output:
+
+- TODO how can I make my context more streamlined? I am still seeing some inconsistencies sometimes day over day with similar tasks.
+  Related paths:
+  Output:
+
+- TODO how can we start to monitor the effectiveness of our prompts/context? I think I would like to start with my personal context, then move on to business context.
+  Related paths:
+  Output:
+
+- TODO how can we relate our ad product catalog to a workable knowledge graph for use in AI recommendation projects?
   Related paths:
   Output:
 
