@@ -2,6 +2,9 @@
 
 | Run date | Evidence window | Scope | Headline findings | Report |
 |---|---|---|---|---|
+| 2026-12-04 | 2026-11-20 through 2026-12-04 | Bulbasaur workspace; >=31 user-started tasks | Evidence-to-decision loops are strong; define stable telemetry identity compatibility and keep standalone readiness mode open | [Report](2026-12-04/last-14-days/report.md) |
+| 2026-11-30 | 2026-11-16 through 2026-11-30 | Bulbasaur workspace; >=44 user-started tasks | Continuity is now established across BQ telemetry, OKF, and Query Engine; reuse Query Engine's minimum evaluation contract and keep readiness mode open | [Report](2026-11-30/last-14-days/report.md) |
+| 2026-11-20 | 2026-11-06 through 2026-11-20 | Bulbasaur workspace; 71 user-started tasks | BQ telemetry continuity is adopted and verification rigor is strong; extend one brief to Sigma and keep standalone readiness mode open | [Report](2026-11-20/last-14-days/report.md) |
 | 2026-11-06 | 2026-10-23 through 2026-11-06 | Bulbasaur workspace; 81 user-started tasks, deep dive | Strong evidence-driven operations and durable repo guidance; adopt continuity briefs and approve standalone readiness mode | [Report](2026-11-06/last-14-days-deep-dive/report.md) |
 | 2026-11-06 | 2026-10-23 through 2026-11-06 | Bulbasaur workspace; recent user-task sample | PR and CI guidance is becoming repository-native; standalone readiness checks remain the one open proposal | [Report](2026-11-06/last-14-days/report.md) |
 | 2026-10-30 | 2026-10-16 through 2026-10-30 | Bulbasaur workspace; 22 user-directed tasks | DAG verification guidance is materially stronger; standalone readiness checks and generated-artifact ownership remain open prior proposals | [Report](2026-10-30/last-14-days/report.md) |

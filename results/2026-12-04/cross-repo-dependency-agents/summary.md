@@ -1,0 +1,7 @@
+# Cross-repository dependency changes and Barkley
+
+Start with a dependency map and a deterministic change event, then ask Barkley to review the impact. For example, a merged dbt schema change emits repository, commit, changed models and contract version; a consumer pipeline checks the referenced contract and reports affected downstream repositories. Bitbucket documents triggering a pipeline in another repository using its trigger-pipeline pipe. [Atlassian documentation](https://support.atlassian.com/bitbucket-cloud/docs/how-to-migrate-from-bamboo-to-bitbucket-pipelines/)
+
+Use three stages: (1) detect and report impacted consumers with links and evidence; (2) create a proposed patch or draft PR in an approved test repository; (3) expand only after measured review quality and owner approval. Make events idempotent by source commit plus consumer, avoid self-trigger loops, scope service identity per repository, and require tests and human review. [Bitbucket push guidance](https://support.atlassian.com/bitbucket-cloud/docs/push-back-to-your-repository/)
+
+The local Barkley onboarding plan currently calls for read-only review and explicitly defers write access. It does not establish that Barkley can dispatch cross-repository work; confirm its project schema, event triggers, credentials, and supported write/PR capabilities with its owners before implementing this design. Local source: `../abtest00/work/projects/infra-migration/new-repos/agent-barkley-setup.md`.

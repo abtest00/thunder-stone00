@@ -8,23 +8,66 @@ be rough; clean them up during the weekly research run.
   Related paths:
   Output:
 
+## 2026-12-07
+
+- TODO Research question or topic.
+  Related paths:
+  Output:
+
+## 2026-11-23
+
+- DONE should I/how can I utilize ASD-STE100 Simplified Technical English (STE) specs when working with LLMs?
+  Related paths:
+  - results/2026-11-06/context-and-skill-evaluation/
+  Output: results/2026-12-04/ste-for-llms/summary.md
+
+- DONE how can we connect our repos so that Barkley either calls out changes or makes its own changes in other repos when a dependency changes?
+  Related paths:
+  - ../abtest00/work/projects/infra-migration/new-repos/agent-barkley-setup.md
+  Output: results/2026-12-04/cross-repo-dependency-agents/summary.md
+
+- DONE how could we create a data engineering agent? or even skill? this comes from my weekly audits.
+  Related paths:
+  - audits/codex-workflow/index.md
+  - results/2026-10-09/agents-vs-skills/
+  Output: results/2026-12-04/data-engineering-agent/summary.md
+
+- TODO how can we create autonomous AI agents at the company? is this part of the Hugo suite?
+  Related paths:
+  Output:
+
+- DONE how can I create my own agnostic agents that will work without me? without anything being kicked off, that can stay working even when I'm not around?
+  Related paths:
+  - results/2026-10-09/agents-vs-skills/
+  Output: results/2026-12-04/autonomous-personal-agents/summary.md
+
 ## 2026-11-09
 
-- TODO revisit my sigma govneranace thin layer epic - it feels like it's dragging on. what else do we need to do to call this complete?
+- DONE Revisit my Sigma governance thin-layer epic: it feels like it is dragging on; what else is needed to call it complete?
   Related paths:
-  Output:
+  - ../abtest00/work/projects/sigma-governance/replan-thin-layer-first.md
+  - ../abtest00/work/projects/sigma-governance/working-roadmap.md
+  - results/2026-10-23/sigma-mcp-connection/
+  Output: results/2026-11-20/sigma-thin-layer-completion/summary.md
 
-- TODO how can I make my context more streamlined? I am still seeing some inconsistencies sometimes day over day with similar tasks.
+- DONE How can I make my context more streamlined? I am seeing day-over-day inconsistencies on similar tasks.
   Related paths:
-  Output:
+  - results/2026-10-16/codex-claude-context-library/
+  - results/2026-11-06/context-and-skill-evaluation/
+  Output: results/2026-11-20/streamline-personal-context/summary.md
 
-- TODO how can we start to monitor the effectiveness of our prompts/context? I think I would like to start with my personal context, then move on to business context.
+- DONE How can we monitor prompt/context effectiveness, starting with personal context and moving to business context?
   Related paths:
-  Output:
+  - ../abtest00/work/projects/okf/testing-context-pi-ads-finance-effectiveness_20260909.md
+  - results/2026-11-06/context-and-skill-evaluation/
+  Output: results/2026-11-20/personal-to-business-context-monitoring/summary.md
 
-- TODO how can we relate our ad product catalog to a workable knowledge graph for use in AI recommendation projects?
+- DONE How can we relate our ad product catalog to a workable knowledge graph for AI recommendation projects?
   Related paths:
-  Output:
+  - ../abtest00/work/projects/new-infra/knowledge-catalog/status.md
+  - ../abtest00/work/projects/new-infra/knowledge-catalog/knowledge-catalog-and-sigma-agent-plan.md
+  - results/2026-10-30/adcp-knowledge-graph-agent/
+  Output: results/2026-11-20/ad-product-catalog-knowledge-graph/summary.md
 
 ## 2026-11-02
 
